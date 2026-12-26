@@ -22,6 +22,3 @@ Offline-ready GST billing, GSTR-1/3B reports, work orders, purchase orders, acco
 * **Contributors:** Looking to make your first open-source PR? Check out our open [`good first issue`](https://github.com) tasks!
 * **Business Users:** Found a bug or need a specific GST/accounting workflow? [Open an issue](https://github.com) or share feedback in [Discussions](https://github.com).
 * **Support:** If this saves time for your business, please give the repository a ⭐!
-
-## 🙏 Credits
-Built on [Free GST Billing Software](https://github.com/IamRamgarhia/Free-GST-Billing-Software) by IamRamgarhia , under the MIT License, and extended with ERP features.
