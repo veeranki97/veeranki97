@@ -1,16 +1,30 @@
-## Hi there 👋
+## Hi, I'm SD Dynamics 👋
 
-<!--
-**veeranki97/veeranki97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Open-source business software for Indian SMEs, contractors and freelancers.**
 
-Here are some ideas to get you started:
+📍 Andhra Pradesh, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 SD Dynamics ERP
+
+![Stars](https://img.shields.io/github/stars/veeranki97/sd-dynamics-erp)
+![Release](https://img.shields.io/github/v/release/veeranki97/sd-dynamics-erp)
+
+Offline-first GST billing and business ERP.
+
+**[Download](https://github.com/veeranki97/sd-dynamics-erp/releases/latest)** · **[Source](https://github.com/veeranki97/sd-dynamics-erp)** · **[Ask for a feature](https://github.com/veeranki97/sd-dynamics-erp/issues)**
+
+| Area | Includes |
+| --- | --- |
+| 🧾 Billing | GST invoices, quotations, credit notes |
+| 📊 Reports | GSTR-1 and GSTR-3B |
+| 🛠️ Operations | Work orders, purchase orders |
+| 💰 Accounts | Accounting, cash book |
+| 👥 People | HRMS, payroll |
+
+## 🙏 Credits
+Built on [Free GST Billing Software](https://github.com/IamRamgarhia/Free-GST-Billing-Software) by IamRamgarhia (DiceCodes).
+
+## ⭐ Support
+If this helps your business, please star the repo.
+
+**Tech:** JavaScript · Node.js
